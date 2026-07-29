@@ -1,0 +1,44 @@
+.card {
+    width: 200px;
+    height: 70px;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 0.5px solid #E1E4E8;
+    justify-content: left;
+        margin-left: 15px;
+}
+
+.h4 {
+
+    color: #8e9396;
+    font-family: "Meiryo";
+    font-weight: 200;
+
+    padding-left: 8px;
+    padding-top: 8px;
+    font-size: 12px;
+
+}
+
+.number {
+    font-family: "Meiryo";
+    font: color #000;
+    font-size: 18px;
+}
+
+
+body {
+    background-color: #F7F8FA;
+}
+
+.display-flex {
+    display: flex;
+}
+
+.card h1 {
+    margin: 8px 0 0 0;
+    line-height: 1;
+    font-size: 25px;
+    padding-left: 8px;
+    padding-top: 3px;
+}
